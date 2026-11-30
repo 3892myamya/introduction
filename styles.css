@@ -212,9 +212,24 @@ main {
 
 .play-buttons {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
   margin-top: 22px;
+}
+
+.play-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.play-label {
+  margin-right: 4px;
+  color: rgba(238, 246, 255, 0.8);
+  font-size: 0.9rem;
+  font-weight: 700;
 }
 
 .play-button {
@@ -620,6 +635,10 @@ main {
 }
 
 @media (max-width: 400px) {
+  .play-label {
+    flex-basis: 100%;
+  }
+
   .site-header {
     padding: 0 10px;
   }
